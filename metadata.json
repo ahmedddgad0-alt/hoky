@@ -1,0 +1,6 @@
+{
+  "name": "LEGENDS OF FOOTBALL",
+  "description": "Realistic 3D football simulation inspired by classic PES 2013 aesthetics, featuring independent ball physics, Match Personality, Legendary Moments, Career Manager, and Skill Challenges.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
